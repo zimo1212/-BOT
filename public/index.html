@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NoPixel Bot — Dashboard</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="mark">N</div><div><b>NoPixel Bot</b><small>CONTROL PANEL</small></div></div>
+    <button class="login" id="login">Connect with Discord</button>
+    <div class="serverbox"><small>SELECT SERVER</small><select id="guild"><option value="">Choose a server…</option></select></div>
+    <nav id="nav">
+      <div class="group">UTILITY</div>
+      <button data-tab="welcome">✋ Welcome & Goodbye</button><button data-tab="autoresponder">➤ Auto Responder</button><button data-tab="leveling">↗ Leveling System</button><button data-tab="autoroles">♟ Auto Roles</button><button data-tab="colors">🎨 Colors</button><button data-tab="selfRoles">☻ Self-Assignable Roles</button><button data-tab="starboard">★ Starboard</button><button data-tab="tempChannels">▣ Temporary Channels</button><button data-tab="tempLinks">↗ Temp Link</button><button data-tab="statistics">▥ Statistics</button><button data-tab="tickets">▤ Tickets</button>
+      <div class="group">MODERATION</div>
+      <button data-tab="moderation">☷ Moderation</button><button data-tab="logs">◴ Logs</button><button data-tab="automod">♟ Automod</button><button data-tab="antiRaid">✋ Anti-Raid</button><button data-tab="vipProtection">⬟ VIP Protection</button>
+      <div class="group">NOTIFICATIONS</div>
+      <button data-tab="notifications">▣ Twitch / YouTube / Kick / Reddit</button>
+      <div class="group">OTHERS</div>
+      <button data-tab="panelLogs">⚒ Control Panel Logs</button><button data-tab="modActions">▤ Mod Actions</button>
+    </nav>
+    <div class="sidefoot">NoPixel Bot <span>v1.0.0</span></div>
+  </aside>
+  <main class="main">
+    <header><div><small>NO PIXEL / DASHBOARD</small><h1 id="heading">Welcome & Goodbye</h1></div><div class="user" id="user">Not connected</div></header>
+    <section class="notice" id="notice">Connect your Discord account, choose a server where you have Manage Server permission, then configure modules.</section>
+    <section class="panel" id="panel"><div class="empty"><div class="bigmark">N</div><h2>Welcome to NoPixel Bot</h2><p>Your server tools, all in one place.</p><button class="primary" id="login2">Connect Discord</button></div></section>
+    <footer><span>© NoPixel Bot</span><span>Built for communities</span></footer>
+  </main>
+</div>
+<script src="/app.js"></script>
+</body></html>
